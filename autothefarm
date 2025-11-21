@@ -17,7 +17,7 @@ for k, v in pairs(userSettings) do
     end
 end
 
-local safeZone = CFrame.new(1110, -8, -3563)
+local safeZone = CFrame.new(6, -23, 18)
 
 local floatPart = Instance.new("Part")
 floatPart.Name = "FloatPlatform"
